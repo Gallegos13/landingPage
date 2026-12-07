@@ -213,7 +213,7 @@ export default function LandingPage() {
         <section className="hero-section">
           <div className="hero-grid container">
             <div className="hero-copy">
-              <span className="hero-kicker"><span className="live-dot" /> EQUIPO DE CLUBS UNID · UNID CAMPECHE</span>
+              <span className="hero-kicker"><span className="live-dot" /> GRUPO ATHLOS · UNID CAMPECHE</span>
               <h1>Los clubes<br />también crean<br /><span>comunidad.</span></h1>
               <p>Clubs UNID conecta a estudiantes con clubes y actividades para descubrir experiencias, participar y hacer comunidad fuera del aula.</p>
               <div className="hero-actions">
@@ -284,7 +284,7 @@ export default function LandingPage() {
 
         <section className="team-section" id="equipo" ref={teamRef}>
           <div className="container">
-            <div className="team-head" data-scroll-reveal><SectionHeading eyebrow="EL EQUIPO DETRÁS DE CLUBS UNID" title={<>Tres personas.<br />Una visión compartida.</>} text="Ángel, Jorge y Gustavo combinan dirección, desarrollo y calidad para construir Clubs UNID." /><span className="team-count">EL EQUIPO <b>03</b></span></div>
+            <div className="team-head" data-scroll-reveal><SectionHeading eyebrow="EL EQUIPO DETRÁS DE CLUBS UNID" title={<>Grupo Athlos.<br />Tres personas, una visión.</>} text="Áthlos significa competencia, logro o hazaña deportiva. Ángel, Jorge y Gustavo combinan dirección, desarrollo y calidad para construir Clubs UNID." /><span className="team-count">EL EQUIPO <b>03</b></span></div>
             <div className="team-progress-track" aria-hidden="true"><motion.div className="team-progress" style={{ scaleX: teamProgress }} /></div>
             <div className="team-grid">
               {team.map((member, index) => <article className={'team-card ' + member.className} key={member.name}>
@@ -314,7 +314,7 @@ export default function LandingPage() {
         </section>
         <section className="closing-section"><div className="container closing-inner" data-scroll-reveal><div><span className="eyebrow"><span className="eyebrow-line" />EL SIGUIENTE PASO</span><h2>Descubre lo que<br /><em>podemos construir juntos.</em></h2></div><a className="button button-dark" href={CONFIG.SPA} target="_blank" rel="noopener noreferrer">Ir a Clubs UNID <ArrowUpRight size={18} /></a></div></section>
       </main>
-      <footer className="site-footer"><div className="container footer-inner"><a className="brand footer-brand" href="#inicio"><span className="brand-mark"><img src={logoLobo} alt="" /></span><span>Clubs UNID</span></a><p>Un proyecto del equipo de Clubs UNID para UNID Campeche.</p><div className="footer-links"><a href="#equipo">Equipo</a><a href="#recursos">Recursos</a><a href={CONFIG.SPA} target="_blank" rel="noopener noreferrer">Plataforma <ArrowUpRight size={13} /></a></div><small>© {CONFIG.ANIO} Equipo de Clubs UNID</small></div></footer>
+      <footer className="site-footer"><div className="container footer-inner"><a className="brand footer-brand" href="#inicio"><span className="brand-mark"><img src={logoLobo} alt="" /></span><span>Clubs UNID</span></a><p>Un proyecto de Grupo Athlos para UNID Campeche.</p><div className="footer-links"><a href="#equipo">Equipo</a><a href="#recursos">Recursos</a><a href={CONFIG.SPA} target="_blank" rel="noopener noreferrer">Plataforma <ArrowUpRight size={13} /></a></div><small>© {CONFIG.ANIO} Grupo Athlos</small></div></footer>
     </div>
   );
 }
